@@ -73,16 +73,8 @@ horizontal: false
 This is a list of things I'm currently working on, within a timescale around a month.
 
 1. Working to improve `mlgw_bns`
-   1. including higher order modes
-   1. aligning the timing of the waveforms and phasing of the modes
-   1. including precession
-   1. improving the evaluation time through an architecture change
-1. Trying to improve the efficiency of `nessai`
+1. Improving the efficiency of `nessai`
 1. Applying to postdocs
-1. Training:
-   1. trail running and cycling
-   1. circus: handstands, acro yoga, acrobatics
-   1. bodyweight calisthenics as a complement
 
 #### Will get to
 
