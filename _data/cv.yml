@@ -11,7 +11,7 @@
 - title: Research
   type: time_table
   contents:
-    - title: "<a href=vhttps://www.fondazioneangelodellariccia.it/>Della Riccia Fellowship</a>"
+    - title: "<a href=https://www.fondazioneangelodellariccia.it/>Della Riccia Fellowship</a>"
       institution: "<a href=https://www.physik.uni-jena.de/64/theoretisch-physikalisches-institut>Theoretisch-Physikalisches Institut</a>, Jena, Germany"
       year: 2026
       extra: "Signals from the cluster: looking for non-circularity in black hole mergers"
@@ -19,11 +19,11 @@
 - title: Education
   type: time_table
   contents:
-    - title: PhD in Astroparticle Physics
+    - title: PhD in Gravitational Wave Physics
       institution: "<a href=https://www.gssi.it/>Gran Sasso Science Institute</a>, L'Aquila, Italy"
-      year: 2021 - now (~2026)
-      extra: "Advisor: Prof. Jan Harms (GSSI)"
-      ongoing: true
+      year: 2021 - 2026
+      extra: "Thesis: <a href=https://jacopok.github.io/thesis/>Fast analysis of long gravitational wave signals</a><br>
+        Advisor: Prof. Jan Harms (GSSI)"
     - title: Galileian school diploma
       institution: "<a href=http://www.unipd-scuolagalileiana.it/>Galileian school of higher studies</a>, Padua, Italy"
       extra: "Thesis: <a href=/assets/pdf/galileian_thesis.pdf>Scientific coding best practices: a case study</a> (<a href=https://github.com/jacopok/clean-coding-thesis>source</a>)<br>
@@ -79,6 +79,9 @@
     - title: <a href="https://github.com/janosch314/GWFish">GWFish</a>
       year: 2022-now
       description: Fisher matrix calculations for various gravitational wave detectors.
+    - title: Contributions
+      description:
+        - "<a href=https://github.com/mj-will/aspire>aspire</a>, <a href=https://github.com/bilby-dev/bilby>bilby</a>, <a href=https://github.com/scipy/scipy>scipy</a>, <a href=https://github.com/gwastro/pycbc>PyCBC</a>"
     - title: <a href="https://github.com/jacopok/mlgw_bns">mlgw_bns</a>
       year: 2021-now
       description: A fast gravitational wave surrogate approximant for binary neutron stars.
@@ -101,16 +104,60 @@
 #       items:
 #         - Max Planck Medal
 
+- title: Selected Talks
+  type: time_table
+  contents:
+    - title: The geometry of lunar gravitational wave detection
+      year: 2026
+      description:
+        - Invited talk at AEI Potsdam (April 2026).
+    - title: Lunar Gravitational Wave Antenna
+      year: 2023 - 2025
+      description:
+        - "Presented at <a href=https://iop.eventsair.com/gr24-amaldi16/>GR Amaldi</a> (July 2025), <a href=https://moriond.in2p3.fr/2025/Gravitation/gravitation-agenda.html>Moriond Gravitation</a> (March 2025), <a href=https://www.crichton.co.uk/event/european-lunar-symposium-2024/>European Lunar Symposium</a> (June 2024), <a href=https://agenda.infn.it/event/34702/>IFAE</a> (April 2023)."
+    - title: Using gravitational wave early warning to pre-point neutron star mergers
+      year: 2024
+      description:
+        - "Presented at the <a href=http://ctao-symposium.org/>CTAO symposium</a> (April 2024) and at <a href=https://moriond.in2p3.fr/2024/VHEPU/>Moriond VHEPU</a> (March 2024)."
+
+- title: Service
+  type: list
+  contents:
+    - Review team member for collaboration papers and software.
+    - "Referee for Physical Review Letters, Physical Review D, Classical and Quantum Gravity, Astronomy and Computing."
+
+- title: Teaching and Outreach
+  type: time_table
+  contents:
+    - title: "<a href=https://www.gssi.it/communication/news-events/item/25904-celebrating-ten-years-of-gravitational-wave-research>GW250114 outreach</a>"
+      year: 2025
+      description:
+        - "Local public events in L'Aquila, <a href=https://www.thehindu.com/sci-tech/science/clearest-black-hole-merger-signal-yet-allows-probe-of-hawkings-law/article70243699.ece>interviews</a>, and a presentation at the <a href=https://sharper-night.lngs.infn.it/>SHARPER festival</a>."
+    - title: "<a href=https://github.com/fellowship-of-clean-code>Fellowship of Clean Code</a>"
+      year: 2022 - 2024
+      description:
+        - Seminars for fellow PhD students on coding practices (testing, git) and statistical methods (nested sampling).
+    - title: Teacher at Summer STEM Academy
+      year: 2020 - 2021
+      description:
+        - "Modules on electrodynamics and the quantum nature of light, and on <a href=https://github.com/jacopok/graphing-tutorial>data visualization</a>, for selected high school students."
+    - title: "Teacher at <a href=http://farericerca.altervista.org/jacopo-tissino/>Fare Ricerca</a>"
+      year: 2020 - 2021
+      description:
+        - Module on research methods for elementary and high school students.
+
 - title: Academic Interests
   type: nested_list
   contents:
     - title: Gravitational Wave Astrophysics
       items:
-        - Fast data analysis techniques
-        - Forecasting for future detectors
-        - "Decihertz GW sources: DWDs, NS-WDs"
-        - EM Follow-up strategies
+        - Fast, no-compromise inference for next-generation detectors
+        - Parameter estimation for eccentric and hyperbolic binaries
+        - Multi-band analysis with terrestrial, lunar and space-based detectors
+        - EM follow-up strategies
     - title: Machine Learning
+      items:
+        - Waveform modelling and sampling for GW astronomy
       # items:
       #   - Description 1.
       #   - Description 2.
