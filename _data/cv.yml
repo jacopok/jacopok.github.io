@@ -26,7 +26,7 @@
       ongoing: true
     - title: Galileian school diploma
       institution: "<a href=http://www.unipd-scuolagalileiana.it/>Galileian school of higher studies</a>, Padua, Italy"
-      extra: "Thesis: <a href=https://github.com/jacopok/clean-coding-thesis>Scientific coding best practices: a case study</a><br>
+      extra: "Thesis: <a href=/assets/pdf/galileian_thesis.pdf>Scientific coding best practices: a case study</a> (<a href=https://github.com/jacopok/clean-coding-thesis>source</a>)<br>
         Advisor: Prof. Luca Heltai (SISSA)"
       year: 2016 - 2022
     - title: Master's degree in Astrophysics and Cosmology
